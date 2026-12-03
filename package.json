@@ -2,7 +2,15 @@
   "name": "pi-context-diet",
   "version": "0.4.1",
   "description": "Pi extension that cuts token spend on long sessions: elides stale tool results from the context, but only when the prompt cache has already gone cold, so it costs nothing. Zero prompt tokens.",
-  "keywords": ["pi-package", "pi-extension", "tokens", "context", "cache", "cost", "compaction"],
+  "keywords": [
+    "pi-package",
+    "pi-extension",
+    "tokens",
+    "context",
+    "cache",
+    "cost",
+    "compaction"
+  ],
   "license": "MIT",
   "author": "sorinirimies",
   "repository": {
@@ -10,9 +18,15 @@
     "url": "git+https://github.com/sorinirimies/pi-context-diet.git"
   },
   "homepage": "https://github.com/sorinirimies/pi-context-diet#readme",
-  "files": ["extensions", "README.md", "LICENSE"],
+  "files": [
+    "extensions",
+    "README.md",
+    "LICENSE"
+  ],
   "pi": {
-    "extensions": ["./extensions/context-diet.ts"]
+    "extensions": [
+      "./extensions/context-diet.ts"
+    ]
   },
   "scripts": {
     "test": "bun test",
@@ -25,8 +39,10 @@
     "@earendil-works/pi-coding-agent": "*"
   },
   "overrides": {
-    "undici": "8.12.3",
-    "minimatch": "11.0.3"
+    "undici": "8.14.0",
+    "minimatch": "11.0.10",
+    "cross-spawn": "7.1.2",
+    "@stablelib/ed25519": "2.1.1"
   },
   "devDependencies": {
     "@earendil-works/pi-coding-agent": "^1.6.0",
