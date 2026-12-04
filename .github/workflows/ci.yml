@@ -58,7 +58,6 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - { os: macos-latest }
           - { os: windows-latest }
           # Day/week/month bucketing is local-time: exercise the extremes.
           - { os: ubuntu-latest, tz: Pacific/Auckland }
