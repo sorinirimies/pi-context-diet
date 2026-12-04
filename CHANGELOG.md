@@ -3,6 +3,39 @@
 Generated from [Conventional Commits](https://www.conventionalcommits.org) by
 [git-cliff](https://git-cliff.org). Do not edit by hand.
 
+## [0.4.2](https://github.com/sorinirimies/pi-context-diet/releases/tag/v0.4.2) — 2026-12-04
+
+
+### 🐛 Fixes
+
+- **ci:** Override vulnerable transitive deps for security audit ([`275cf01`](https://github.com/sorinirimies/pi-context-diet/commit/275cf01d3c9b559ee42384ddd5a4a39f4cffd9c6))
+
+### 🔧 Build & CI
+
+- **deps:** Bump Gitea workflow actions ([`e719c64`](https://github.com/sorinirimies/pi-context-diet/commit/e719c6481590b0ab7215fe42a75c076c8c334aa9))
+- **deps:** Bump taiki-e/install-action from 2.87.32 to 2.90.2 (#7) ([`d1272fe`](https://github.com/sorinirimies/pi-context-diet/commit/d1272fe2aeffe6520c353321ab72ddfa31ff6167))
+- **deps:** Bump taiki-e/install-action from 2.90.2 to 2.90.3 (#8) ([`46bcfc1`](https://github.com/sorinirimies/pi-context-diet/commit/46bcfc13bac8a622436ae1dff8d5d7ccac1cb829))
+- **deps:** Bump Gitea workflow actions ([`5b65436`](https://github.com/sorinirimies/pi-context-diet/commit/5b6543697b2242189df6c91cb6a83dd36e48f7d8))
+- **deps:** Bump hustcer/setup-nu from 3.29 to 3.30 (#9) ([`dce6b0c`](https://github.com/sorinirimies/pi-context-diet/commit/dce6b0c30b74031fc4eb2cf9370266f794168db8))
+- **deps:** Bump taiki-e/install-action from 2.90.3 to 2.90.6 (#10) ([`dbaa877`](https://github.com/sorinirimies/pi-context-diet/commit/dbaa87752aaeec4c0b3b74dffc2d0eabcaeb0206))
+- **deps:** Bump Gitea workflow actions ([`9c14612`](https://github.com/sorinirimies/pi-context-diet/commit/9c14612cbe5a2625a3bc38ebad521b97fd19b241))
+- **deps:** Open an issue when the nightly fails; fix header comment ([`5fa3c62`](https://github.com/sorinirimies/pi-context-diet/commit/5fa3c62c8c37e84fe271d5e7cf64665bc0025d7c))
+- **deps:** Move the nightly failure notice into scripts/ci/notify_failure.nu ([`0189f13`](https://github.com/sorinirimies/pi-context-diet/commit/0189f1350ebd3bbba1906af3027551bec79e4e1e))
+- **deps:** Bump taiki-e/install-action from 2.90.6 to 2.90.11 (#12) ([`a80ead5`](https://github.com/sorinirimies/pi-context-diet/commit/a80ead5670ed4f0d173710aafcc3cbc7789eec21))
+- **deps:** Bump Gitea workflow actions ([`2c7990f`](https://github.com/sorinirimies/pi-context-diet/commit/2c7990ffcdcf223b3f62495255899cd1aeb9d1ae))
+
+### 🧹 Chores
+
+- Nightly dev-tooling lockfile update 2026-11-10 (not released) ([`f0efb73`](https://github.com/sorinirimies/pi-context-diet/commit/f0efb737b8c552dda087dda7df8717cc55378975))
+- Nightly dev-tooling lockfile update 2026-11-11 (not released) ([`fc80440`](https://github.com/sorinirimies/pi-context-diet/commit/fc80440576398573050609bfd17474211f46a8b5))
+- Nightly dev-tooling lockfile update 2026-11-12 (not released) ([`961c9fb`](https://github.com/sorinirimies/pi-context-diet/commit/961c9fb8958fff88b965ddf7711192af764252c1))
+- Nightly dev-tooling lockfile update 2026-11-13 (not released) ([`610d77f`](https://github.com/sorinirimies/pi-context-diet/commit/610d77f4088cb6e8b70d238e9a7f30f20eee708c))
+- Nightly dev-tooling lockfile update 2026-11-17 (not released) ([`0244746`](https://github.com/sorinirimies/pi-context-diet/commit/02447462523d4ee3b451057da821ab85fca5f4f1))
+- Nightly dev-tooling lockfile update 2026-11-18 (not released) ([`317d1c4`](https://github.com/sorinirimies/pi-context-diet/commit/317d1c4d01fec8968d97fbbe5685883c44fdb09f))
+- Nightly dev-tooling lockfile update 2026-11-20 (not released) ([`dfd371f`](https://github.com/sorinirimies/pi-context-diet/commit/dfd371fe7aab14d508519f19c13867653605b53f))
+- Nightly dev-tooling lockfile update 2026-11-21 (not released) ([`dd4f417`](https://github.com/sorinirimies/pi-context-diet/commit/dd4f417ef63ce5139376b5395165cb306d97333d))
+- Nightly dev-tooling lockfile update 2026-11-22 (not released) ([`891c02e`](https://github.com/sorinirimies/pi-context-diet/commit/891c02eaf1895151a1fa8f369b4b8caa6dfb28e8))
+- Nightly dev-tooling lockfile update 2026-11-24 (not released) ([`d5a873f`](https://github.com/sorinirimies/pi-context-diet/commit/d5a873f24999c9a306504a47c015cbdac9cb5912))
 ## [0.4.1](https://github.com/sorinirimies/pi-context-diet/releases/tag/v0.4.1) — 2026-11-09
 
 
