@@ -3,6 +3,16 @@
 Generated from [Conventional Commits](https://www.conventionalcommits.org) by
 [git-cliff](https://git-cliff.org). Do not edit by hand.
 
+## [0.4.3](https://github.com/sorinirimies/pi-context-diet/releases/tag/v0.4.3) — 2026-12-05
+
+
+### 🐛 Fixes
+
+- Read both npm pack --json shapes in the quality gate (npm 12) ([`a5f0776`](https://github.com/sorinirimies/pi-context-diet/commit/a5f07762b42fba5b300fcc374a1ae74168f13b7d))
+
+### 🔧 Build & CI
+
+- Run macOS nightly in macos.yml, not on every push ([`2329550`](https://github.com/sorinirimies/pi-context-diet/commit/2329550ad458a5a04125b9e9d519726f6b8ac16f))
 ## [0.4.2](https://github.com/sorinirimies/pi-context-diet/releases/tag/v0.4.2) — 2026-12-04
 
 
