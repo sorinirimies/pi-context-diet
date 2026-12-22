@@ -11,7 +11,7 @@
     "cost",
     "compaction"
   ],
-  "license": "MIT",
+  "license": "MIT OR Apache-2.0",
   "author": "sorinirimies",
   "repository": {
     "type": "git",
@@ -21,7 +21,8 @@
   "files": [
     "extensions",
     "README.md",
-    "LICENSE"
+    "LICENSE",
+    "LICENSE-APACHE"
   ],
   "pi": {
     "extensions": [
@@ -39,6 +40,7 @@
     "@earendil-works/pi-coding-agent": "*"
   },
   "overrides": {
+    "semver": "7.8.6",
     "undici": "8.14.0",
     "minimatch": "11.0.10",
     "cross-spawn": "7.1.2",
