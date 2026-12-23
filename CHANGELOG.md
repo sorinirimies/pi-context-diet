@@ -3,6 +3,12 @@
 Generated from [Conventional Commits](https://www.conventionalcommits.org) by
 [git-cliff](https://git-cliff.org). Do not edit by hand.
 
+## [0.4.5](https://github.com/sorinirimies/pi-context-diet/releases/tag/v0.4.5) — 2026-12-23
+
+
+### 🐛 Fixes
+
+- **ci:** Reject stale dependency update artifacts ([`801d469`](https://github.com/sorinirimies/pi-context-diet/commit/801d469d591a28438fd7cc7023868c8552a48d1f))
 ## [0.4.4](https://github.com/sorinirimies/pi-context-diet/releases/tag/v0.4.4) — 2026-12-22
 
 
