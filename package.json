@@ -25,6 +25,7 @@
     "LICENSE-APACHE"
   ],
   "pi": {
+    "messages": "read-only",
     "extensions": [
       "./extensions/context-diet.ts"
     ]
