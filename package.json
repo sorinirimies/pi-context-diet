@@ -42,7 +42,7 @@
   "overrides": {
     "semver": "7.8.6",
     "undici": "8.14.0",
-    "minimatch": "11.0.10",
+    "minimatch": "11.0.33",
     "cross-spawn": "7.1.2",
     "@stablelib/ed25519": "2.1.1"
   },
