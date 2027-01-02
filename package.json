@@ -44,11 +44,12 @@
     "undici": "8.14.0",
     "minimatch": "11.0.33",
     "cross-spawn": "7.1.2",
-    "@stablelib/ed25519": "2.1.1"
+    "@stablelib/ed25519": "2.1.1",
+    "@aws-sdk/credential-provider-node": "3.972.98"
   },
   "devDependencies": {
-    "@earendil-works/pi-coding-agent": "^1.6.0",
-    "@types/bun": "^1.4.5",
-    "typescript": "^7.0.2"
+    "@earendil-works/pi-coding-agent": "^1.12.0",
+    "@types/bun": "^1.5.0",
+    "typescript": "^7.1.2"
   }
 }
