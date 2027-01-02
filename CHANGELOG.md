@@ -3,6 +3,12 @@
 Generated from [Conventional Commits](https://www.conventionalcommits.org) by
 [git-cliff](https://git-cliff.org). Do not edit by hand.
 
+## [0.4.7](https://github.com/sorinirimies/pi-context-diet/releases/tag/v0.4.7) — 2027-01-02
+
+
+### 🐛 Fixes
+
+- **deps:** Drop the AWS override and follow pi-ai's exact pin ([`196618b`](https://github.com/sorinirimies/pi-context-diet/commit/196618bb983e31813dec24c60e5d5ffcd8a07859))
 ## [0.4.6](https://github.com/sorinirimies/pi-context-diet/releases/tag/v0.4.6) — 2027-01-02
 
 
