@@ -3,6 +3,17 @@
 Generated from [Conventional Commits](https://www.conventionalcommits.org) by
 [git-cliff](https://git-cliff.org). Do not edit by hand.
 
+## [0.4.6](https://github.com/sorinirimies/pi-context-diet/releases/tag/v0.4.6) — 2027-01-02
+
+
+### 🐛 Fixes
+
+- **ci:** Bump pinned transitive deps past advisories ([`5a4f843`](https://github.com/sorinirimies/pi-context-diet/commit/5a4f843c2c61b4a7ec8bb86e9d2cd34efb63439e))
+
+### 🔧 Build & CI
+
+- **deps:** Bump taiki-e/install-action from 2.91.3 to 2.91.8 (#19) ([`b0e9142`](https://github.com/sorinirimies/pi-context-diet/commit/b0e9142bf65bebc88a616e1bf5ea26d7b2f8cede))
+- **deps:** Bump Gitea workflow actions ([`ff66796`](https://github.com/sorinirimies/pi-context-diet/commit/ff66796015f69166912a205b3c555610cf39cbf5))
 ## [0.4.5](https://github.com/sorinirimies/pi-context-diet/releases/tag/v0.4.5) — 2026-12-23
 
 
